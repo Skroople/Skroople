@@ -23,7 +23,6 @@ Computer Engineering student with a habit of opening things up to see how they w
 | [cache-simulator](https://github.com/Skroople/cache-simulator) | Python | Set-associative cache with LRU, tuned for lowest AMAT under a 4 KB budget |
 | [integer-multiplier](https://github.com/Skroople/integer-multiplier) | Python | 32-bit shift-and-add hardware multiplier using only bitwise logic |
 | [information-for-everyone](https://github.com/Skroople/information-for-everyone) | Java, Android | Android app with health, legal and social-support info, daily tips and notifications |
-| [ctf-writeups](https://github.com/Skroople/ctf-writeups) | Markdown | Writeups for TryHackMe rooms and retired HackTheBox machines |
 
 ## 🧰 Tech
 
