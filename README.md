@@ -17,7 +17,7 @@ Computer Engineering student with a habit of opening things up to see how they w
 | [arp-spoof-detector](https://github.com/Skroople/arp-spoof-detector) | Python, Scapy | Detects ARP spoofing on your LAN by flagging IPs whose MAC changes |
 | [hash-tool](https://github.com/Skroople/hash-tool) | Python | Hash identifier and wordlist recovery helper for CTFs |
 | [p2p-file-sharing](https://github.com/Skroople/p2p-file-sharing) | Python, UDP/TCP, Diffie-Hellman | LAN peer-to-peer file transfer from raw sockets, with encrypted downloads verified in Wireshark |
-| SherLook – Catfish Check | Swift, iOS, Supabase | My own iOS app, currently in TestFlight testing |
+| SherLook – Catfish Check | React, Capacitor (iOS), Cloudflare Workers | My own iOS app, currently in TestFlight testing |
 | [trip-analyzer](https://github.com/Skroople/trip-analyzer) | C++17 | One-pass O(n) ride-share data analyzer with a CSV parser that survives dirty data |
 | [legv8-assembler](https://github.com/Skroople/legv8-assembler) → [legv8-datapath](https://github.com/Skroople/legv8-datapath) | Python | LEGv8 assembler and a single-cycle CPU simulator that runs its machine code |
 | [cache-simulator](https://github.com/Skroople/cache-simulator) | Python | Set-associative cache with LRU, tuned for lowest AMAT under a 4 KB budget |
