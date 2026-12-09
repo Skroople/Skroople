@@ -27,6 +27,13 @@ Computer Engineering student with a habit of opening things up to see how they w
 | SherLook – Catfish Check | React, Capacitor (iOS), Cloudflare Workers | My own iOS app, currently in TestFlight testing (private code) |
 | [information-for-everyone](https://github.com/Skroople/information-for-everyone) | Java, Android | Android app with health, legal and social-support info, daily tips and notifications (team project) |
 
+### Algorithms and concurrency
+
+| Project | Stack | What it does |
+|---|---|---|
+| [MediDrone_CVRP](https://github.com/Skroople/MediDrone_CVRP) | Python, Tkinter | Drone delivery route planner comparing Clarke-Wright, a Genetic Algorithm and Tabu Search, with a desktop app (team project) |
+| [cmp3001-print-queue](https://github.com/Skroople/cmp3001-print-queue) | Java | Bounded print queue where client and printer threads share one buffer, synchronised only with semaphores |
+
 ### Computer architecture and C++
 
 | Project | Stack | What it does |
